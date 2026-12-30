@@ -1,0 +1,688 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #087f8c;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #263746;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #00a99d;
+}
+
+.appointment-btn,
+.main-btn {
+  background: #00bfa6;
+  color: white;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.appointment-btn:hover,
+.main-btn:hover {
+  background: #008f83;
+  transform: translateY(-2px);
+}
+
+/* HOME HERO */
+
+.hero {
+  min-height: 600px;
+
+  background:
+  
+    url("https://images.squarespace-cdn.com/content/v1/619303327cdf0c348f2c968b/f495da12-50b1-4fce-b51d-19e92b6d0be3/IMG_20221114_100855.jpg")
+    center center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: darkgoldenrod;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.hero-content p {
+  font-size: 19px;
+  line-height: 1.8;
+  color: #e4f4ff;
+  margin-bottom: 30px;
+}
+
+.hero .main-btn {
+  background: #00bfa6;
+  color: #ffffff;
+  padding: 15px 28px;
+  border-radius: 8px;
+}
+
+.hero .main-btn:hover {
+  background: #008f83;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+  padding: 65px 8%;
+}
+
+.section h1,
+.section > h2 {
+  text-align: center;
+  color: #075985;
+  margin-bottom: 30px;
+}
+
+/* INTRO */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.intro h2 {
+  color: #075985;
+  margin-bottom: 18px;
+  font-size: 30px;
+}
+
+.intro p {
+  line-height: 1.8;
+  color: #52616b;
+}
+
+.intro img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+  background: #eaf6fb;
+  text-align: center;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+}
+
+.highlight-card h3 {
+  color: #087f8c;
+  margin-bottom: 12px;
+}
+
+/* SERVICES */
+
+.service-page {
+  background: #f4f9fd;
+}
+
+.page-description {
+  text-align: center;
+  margin: -15px 0 35px;
+  color: #52616b;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.service-info {
+  padding: 22px;
+}
+
+.service-info h2 {
+  color: #087f8c;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.service-info p {
+  line-height: 1.6;
+  color: #52616b;
+}
+
+/* ABOUT */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.about-content img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-content h2 {
+  color: #087f8c;
+  margin: 18px 0 10px;
+}
+
+.about-content p {
+  line-height: 1.8;
+  color: #52616b;
+}
+
+/* CONTACT */
+
+.contact-page > p {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.contact-info {
+  background: #eaf6fb;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.contact-info h2 {
+  color: #075985;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.contact-info img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccd6dd;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00a99d;
+}
+
+.contact-form button {
+  padding: 15px;
+  background: #00bfa6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #008f83;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #062b49;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  line-height: 2;
+}
+
+.footer h2 {
+  color: #00d5bd;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlight-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .intro,
+  .about-content,
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 45px 5%;
+  }
+
+  .hero {
+    min-height: 450px;
+    padding: 45px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
+
+.payment-section {
+  width: 100%;
+}
+
+.payment-section h2 {
+  color: #087f8c;
+  margin-bottom: 20px;
+}
+
+.payment-section p {
+  margin-bottom: 12px;
+}
+
+.payment-section button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #087f8c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.payment-section .cancel-payment {
+  background: #666;
+}
+
+
+/* CONTACT */
+
+.contact-page > p {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.contact-info {
+  background: #eaf6fb;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.contact-info h2 {
+  color: #075985;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.contact-info img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+  width: 100%;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* Form heading */
+
+.contact-form h2 {
+  color: #075985;
+  margin-bottom: 25px;
+}
+
+/* Individual fields */
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.contact-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #263746;
+}
+
+/* Input and textarea */
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccd6dd;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00a99d;
+}
+
+.contact-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* Buttons */
+
+.contact-form button {
+  width: 100%;
+  padding: 15px;
+  background: #00bfa6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #008f83;
+}
+
+/* PAYMENT SECTION */
+
+.payment-section {
+  width: 100%;
+}
+
+.payment-section h2 {
+  color: #087f8c;
+  margin-bottom: 22px;
+}
+
+.payment-section h3 {
+  color: #075985;
+  margin: 25px 0 15px;
+}
+
+.payment-section p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.appointment-summary {
+  background: #eaf6fb;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 22px 0;
+  overflow-wrap: anywhere;
+}
+
+.appointment-summary p {
+  margin-bottom: 12px;
+}
+
+.payment-section button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #087f8c;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.payment-section button:hover {
+  background: #05636d;
+}
+
+.payment-section .cancel-payment {
+  background: #666666;
+}
+
+.payment-section .cancel-payment:hover {
+  background: #444444;
+}
+
+/* RESPONSIVE CONTACT FORM */
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+}
+
+
+/* BEAUTIFUL MOVING WELCOME BANNER */
+
+.welcome-banner {
+  width: 100%;
+  overflow: hidden;
+  padding: 18px 0;
+  background: linear-gradient(90deg, #eaf6fb, #d1f5ef, #eaf6fb);
+  border-bottom: 2px solid #00bfa6;
+  white-space: nowrap;
+}
+
+.welcome-track {
+  display: inline-block;
+  animation: moveWelcome 12s linear infinite;
+}
+
+.welcome-track span {
+  display: inline-block;
+  padding-left: 100vw;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: bold;
+  font-style: italic;
+  letter-spacing: 2px;
+  color: #087f8c;
+  text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+}
+
+@keyframes moveWelcome {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* Pause animation when hovered */
+.welcome-banner:hover .welcome-track {
+  animation-play-state: paused;
+}
+
+/* Mobile responsive */
+@media (max-width: 550px) {
+  .welcome-track span {
+    font-size: 22px;
+  }
+
+  .welcome-banner {
+    padding: 15px 0;
+  }
+}
+
+

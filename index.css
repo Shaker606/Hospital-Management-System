@@ -1,0 +1,17 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7fbff;
+  color: #263746;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
