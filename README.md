@@ -42,31 +42,6 @@ This project focuses on frontend design, React component development, responsive
 | React Hooks | State management and form interactions |
 | Git & GitHub | Version control and project hosting |
 
-## 📂 Project Structure
-
-
-Yashoda-Hospitals/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   │   ├── Home.jsx
-│   │   ├── Service.jsx
-│   │   ├── AboutUs.jsx
-│   │   ├── Contact.jsx
-│   │   └── Payment.jsx
-│   │
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-│
-├── index.html
-├── package.json
-├── package-lock.json
-└── README.md
-
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
